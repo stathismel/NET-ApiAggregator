@@ -1,0 +1,33 @@
+[
+  {
+    "ContainingType": "ApiAggregator.Controllers.AggregationController",
+    "Method": "Search",
+    "RelativePath": "api/Aggregation/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "q",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sort",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiAggregator.Controllers.AggregationController",
+    "Method": "Stats",
+    "RelativePath": "api/Aggregation/stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

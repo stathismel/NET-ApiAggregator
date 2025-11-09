@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiAggregator", "src\ApiAggregator\ApiAggregator.csproj", "{C1F4C3A0-11AB-4A4E-B392-25E12A52BB89}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiAggregator.Tests", "src\ApiAggregator.Tests\ApiAggregator.Tests.csproj", "{C86A28E8-EE28-4C07-8E64-3A273EF6B101}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1F4C3A0-11AB-4A4E-B392-25E12A52BB89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1F4C3A0-11AB-4A4E-B392-25E12A52BB89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1F4C3A0-11AB-4A4E-B392-25E12A52BB89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1F4C3A0-11AB-4A4E-B392-25E12A52BB89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C86A28E8-EE28-4C07-8E64-3A273EF6B101}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C86A28E8-EE28-4C07-8E64-3A273EF6B101}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C86A28E8-EE28-4C07-8E64-3A273EF6B101}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C86A28E8-EE28-4C07-8E64-3A273EF6B101}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
